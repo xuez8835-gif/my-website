@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>スイーツ感想投稿｜Sweets & Happiness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div id="header_area">
+      <h1><a href="index.html"><img src="image/logo.webp" alt="Sweets&Happiness"></a></h1>
+      <nav>
+        <div id="gnavi">
+          <ul>
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="./bunnkai.html">和菓子洋菓子文化紹介</a></li>
+            <li><a href="./tiikibetu.html">地域別スイーツ</a></li>
+            <li><a href="./ninnkimeinyu.html">人気メニュー</a></li>
+            <li><a href="./kannsou.html">スイーツ感想投稿</a>
+            </li>
+
+          </ul>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+  <main>
+    <!-- スイーツ感想フォーム -->
+    <div class="sweet-form-wrap">
+      <div class="sweet-form-header">
+        <h1>スイーツ感想フォーム</h1>
+        <p class="sweet-form-lead">お気に入りのスイーツについて、あなたの感想を聞かせてください。</p>
+      </div>
+
+      <form class="sweet-form" method="POST" action="feedback.php">
+        <!-- フルネーム -->
+        <div class="sweet-form-item">
+          <label class="sweet-form-label">
+            フルネーム <em class="sweet-required">必須</em>
+          </label>
+          <input type="text" name="fullname" class="sweet-input" placeholder="例：佐藤 はなこ" required>
+        </div>
+
+        <!-- 連絡先 -->
+        <div class="sweet-form-item">
+          <label class="sweet-form-label">
+            連絡先 <em class="sweet-required">必須</em>
+          </label>
+          <input type="text" name="contact" class="sweet-input" placeholder="メールアドレスまたは電話番号" required>
+        </div>
+
+        <!-- 評価 -->
+        <div class="sweet-form-item">
+          <label class="sweet-form-label">
+            評価 <em class="sweet-required">必須</em>
+          </label>
+          <select name="score" class="sweet-select" required>
+            <option value="">選択してください</option>
+            <option value="5">5点 とても良い</option>
+            <option value="4">4点 良い</option>
+            <option value="3">3点 普通</option>
+            <option value="2">2点 少し残念</option>
+            <option value="1">1点 残念</option>
+          </select>
+        </div>
+
+        <!-- ご意見・ご提案 -->
+        <div class="sweet-form-item">
+          <label class="sweet-form-label">
+            ご意見・ご提案 <em class="sweet-required">必須</em>
+          </label>
+          <textarea name="comment" class="sweet-textarea" placeholder="気になった点、おすすめしたい点、改善してほしい点などを書いてください。"
+            required></textarea>
+        </div>
+
+        <!-- 送信ボタン -->
+        <div class="sweet-form-submit">
+          <button type="submit" class="sweet-submit-btn">
+            感想を送信する
+          </button>
+        </div>
+      </form>
+    </div>
+
+  </main>
+  <footer>
+    <div id="footer_inner">
+      <p class="footer_title">Sweets & Happiness</p>
+      <p class="footer_subtitle">スイーツ文化紹介サイト</p>
+
+
+
+      <p>制作:017 シュユキ</p>
+      <div class="footer_line"></div>
+
+      <small>© 2026 スイーツ文化紹介サイト</small>
+    </div>
+  </footer>
+
+</body>
+
+</html>
